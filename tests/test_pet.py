@@ -43,12 +43,6 @@ class TestPet:
             payload = {
                 "id": 1,
                 "name": "Buddy",
-                "category": {
-                    'id': 1,
-                    'name': 'Dogs'
-                },
-                "photoUrls": ["https://example.com/buddy.jpg"],
-                "tags": [{"id": 1, "name": "cute"}],
                 "status": "available"
             }
 
@@ -67,7 +61,7 @@ class TestPet:
 
 
     @allure.title('Добавление нового питомца с полными данными')
-    def test_add_pet(self):
+    def test_add_pet_full_data(self):
         with allure.step('Подготовка данных для создания'):
             payload = {
                 "id": 10,
