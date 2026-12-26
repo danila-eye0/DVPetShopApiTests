@@ -126,7 +126,7 @@ class TestPet:
 
 
     @allure.title('Удаление питомца по ID')
-    def test_update_pet(self, create_pet):
+    def test_delete_pet(self, create_pet):
         with allure.step('Получение ID созданного питомца'):
             pet_id = create_pet['id']
 
